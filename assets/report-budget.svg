@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="300" viewBox="0 0 420 300" fill="none">
+<rect width="420" height="300" rx="34" fill="#0D1B18"/>
+<rect x="28" y="28" width="364" height="244" rx="28" fill="#10231F" stroke="#24463E"/>
+<text x="54" y="74" fill="#91AFA5" font-family="Arial" font-size="22">Presupuesto</text>
+<text x="54" y="140" fill="#F8FAFC" font-family="Arial" font-size="52" font-weight="700">VAR</text>
+<path d="M54 218 C96 180, 138 234, 185 196 S270 154, 336 126" stroke="url(#g)" stroke-width="8" stroke-linecap="round"/>
+<circle cx="336" cy="126" r="10" fill="#60A5FA"/>
+<rect x="54" y="238" width="96" height="12" rx="6" fill="#60A5FA" fill-opacity=".55"/>
+<rect x="166" y="238" width="64" height="12" rx="6" fill="#8B5CF6" fill-opacity=".55"/>
+<rect x="246" y="238" width="112" height="12" rx="6" fill="#60A5FA" fill-opacity=".28"/>
+<defs><linearGradient id="g" x1="54" y1="126" x2="336" y2="218" gradientUnits="userSpaceOnUse"><stop stop-color="#60A5FA"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient></defs>
+</svg>
